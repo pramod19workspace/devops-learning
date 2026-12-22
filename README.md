@@ -1,36 +1,24 @@
-# 🚀 DevOps Learning Journey
+# DevOps learning
 
-A structured, hands-on journey from developer to DevOps engineer.  
-Built in public. No expensive courses — just YouTube, documentation, and daily practice.
+I'm learning DevOps. This repo has my notes and practice work.
 
-## 👨‍💻 About Me
-Software developer with ~3 years of experience, transitioning into DevOps.  
-Target: Mid-level DevOps Engineer role by April 2027.
+## Where I am
 
-## 🗺️ Roadmap
+Phase 1. I've done the first Linux sessions and I'm learning Git now.
 
-| Phase | Topic |
-|-------|-------|
-| Phase 1 | Linux + Networking + Shell Scripting |
-| Phase 2 | Git + Docker |
-| Phase 3 | CI/CD + ArgoCD + GitOps |
-| Phase 4 | AWS |
-| Phase 5 | Terraform |
-| Phase 6 | Kubernetes |
-| Phase 7 | Ansible + Monitoring + Interview Prep |
+## My plan
 
-## 🛠️ Tools & Tech
-`Linux` `Bash` `Git` `Docker` `AWS` `Terraform` `Kubernetes` `Ansible` `CI/CD` `ArgoCD`
+1. Linux, Git, Bash and networking basics
+2. Python
+3. Docker
+4. CI/CD with GitHub Actions
+5. AWS
+6. Terraform
+7. Kubernetes
+8. Monitoring
+9. Final project
 
-## 📖 Learning Philosophy
-- Learn by building, not just watching
-- Document everything publicly
-- 60% doing, 40% watching
-- AI assistance + free YouTube resources only
+## Links
 
-## 📂 Repository Structure
-Each folder maps to a roadmap topic and contains notes, scripts, and mini projects.
-
-## 🔗 Follow Along
-- LinkedIn: [Pramod's LinkedIn](https://www.linkedin.com/in/pramod19workspace/)
-- Instagram: [@devops_seeker](https://www.instagram.com/devops_seeker/)
+- [My website](https://pramod19workspace.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/pramod19workspace/)
